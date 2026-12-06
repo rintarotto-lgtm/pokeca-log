@@ -6,14 +6,6 @@
   "pack": "MEGAドリームex",
   "history": [
     {
-      "date": "2026-06-08",
-      "sale": 34000,
-      "buy": 26900,
-      "mercari": 32200,
-      "psa10Sale": 70400,
-      "psa10Buy": 53400
-    },
-    {
       "date": "2026-06-09",
       "sale": 34300,
       "buy": 27200,
@@ -1444,15 +1436,23 @@
       "mercari": 37400,
       "psa10Sale": 49600,
       "psa10Buy": 53300
+    },
+    {
+      "date": "2026-12-06",
+      "sale": 32800,
+      "buy": 28400,
+      "mercari": 37400,
+      "psa10Sale": 49000,
+      "psa10Buy": 52900
     }
   ],
-  "currentSale": 33200,
-  "currentBuy": 28500,
+  "currentSale": 32800,
+  "currentBuy": 28400,
   "currentMercari": 37400,
-  "psa10CurrentSale": 49600,
-  "psa10CurrentBuy": 53300,
+  "psa10CurrentSale": 49000,
+  "psa10CurrentBuy": 52900,
   "initialSale": 82800,
   "maxSale": 82800,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-05"
+  "lastUpdated": "2026-12-06"
 }
