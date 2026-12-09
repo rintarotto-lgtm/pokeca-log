@@ -6,12 +6,6 @@
   "pack": "トリプレットビート",
   "history": [
     {
-      "date": "2026-06-11",
-      "sale": 4200,
-      "buy": 1600,
-      "mercari": 4000
-    },
-    {
       "date": "2026-06-12",
       "sale": 4200,
       "buy": 1600,
@@ -1084,13 +1078,19 @@
       "sale": 3700,
       "buy": 1600,
       "mercari": 3700
+    },
+    {
+      "date": "2026-12-09",
+      "sale": 3700,
+      "buy": 1600,
+      "mercari": 3600
     }
   ],
   "currentSale": 3700,
   "currentBuy": 1600,
-  "currentMercari": 3700,
+  "currentMercari": 3600,
   "initialSale": 5500,
   "maxSale": 5500,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-08"
+  "lastUpdated": "2026-12-09"
 }
