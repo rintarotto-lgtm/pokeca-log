@@ -6,14 +6,6 @@
   "pack": "バイオレットex",
   "history": [
     {
-      "date": "2026-06-12",
-      "sale": 19600,
-      "buy": 12100,
-      "mercari": 15400,
-      "psa10Sale": 43200,
-      "psa10Buy": 38200
-    },
-    {
       "date": "2026-06-13",
       "sale": 19800,
       "buy": 12000,
@@ -1444,15 +1436,23 @@
       "mercari": 13500,
       "psa10Sale": 45000,
       "psa10Buy": 37000
+    },
+    {
+      "date": "2026-12-10",
+      "sale": 19400,
+      "buy": 11100,
+      "mercari": 13500,
+      "psa10Sale": 45400,
+      "psa10Buy": 36600
     }
   ],
-  "currentSale": 19300,
-  "currentBuy": 11200,
+  "currentSale": 19400,
+  "currentBuy": 11100,
   "currentMercari": 13500,
-  "psa10CurrentSale": 45000,
-  "psa10CurrentBuy": 37000,
+  "psa10CurrentSale": 45400,
+  "psa10CurrentBuy": 36600,
   "initialSale": 16500,
   "maxSale": 19900,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-09"
+  "lastUpdated": "2026-12-10"
 }
