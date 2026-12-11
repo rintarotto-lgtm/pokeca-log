@@ -6,14 +6,6 @@
   "pack": "スタートデッキ100",
   "history": [
     {
-      "date": "2026-06-13",
-      "sale": 15700,
-      "buy": 14100,
-      "mercari": 16700,
-      "psa10Sale": 32600,
-      "psa10Buy": 28900
-    },
-    {
       "date": "2026-06-14",
       "sale": 15700,
       "buy": 14200,
@@ -1444,15 +1436,23 @@
       "mercari": 18100,
       "psa10Sale": 30500,
       "psa10Buy": 30700
+    },
+    {
+      "date": "2026-12-11",
+      "sale": 14800,
+      "buy": 13800,
+      "mercari": 18300,
+      "psa10Sale": 30400,
+      "psa10Buy": 30900
     }
   ],
   "currentSale": 14800,
-  "currentBuy": 14000,
-  "currentMercari": 18100,
-  "psa10CurrentSale": 30500,
-  "psa10CurrentBuy": 30700,
+  "currentBuy": 13800,
+  "currentMercari": 18300,
+  "psa10CurrentSale": 30400,
+  "psa10CurrentBuy": 30900,
   "initialSale": 17500,
   "maxSale": 18200,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-10"
+  "lastUpdated": "2026-12-11"
 }
