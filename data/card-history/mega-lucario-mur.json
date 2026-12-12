@@ -6,14 +6,6 @@
   "pack": "メガブレイブ",
   "history": [
     {
-      "date": "2026-06-14",
-      "sale": 68500,
-      "buy": 36700,
-      "mercari": 55900,
-      "psa10Sale": 110600,
-      "psa10Buy": 84800
-    },
-    {
       "date": "2026-06-15",
       "sale": 67800,
       "buy": 36200,
@@ -1444,15 +1436,23 @@
       "mercari": 49700,
       "psa10Sale": 99900,
       "psa10Buy": 88600
+    },
+    {
+      "date": "2026-12-12",
+      "sale": 67700,
+      "buy": 37800,
+      "mercari": 49400,
+      "psa10Sale": 99500,
+      "psa10Buy": 89000
     }
   ],
-  "currentSale": 68700,
-  "currentBuy": 37300,
-  "currentMercari": 49700,
-  "psa10CurrentSale": 99900,
-  "psa10CurrentBuy": 88600,
+  "currentSale": 67700,
+  "currentBuy": 37800,
+  "currentMercari": 49400,
+  "psa10CurrentSale": 99500,
+  "psa10CurrentBuy": 89000,
   "initialSale": 67000,
   "maxSale": 73600,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-11"
+  "lastUpdated": "2026-12-12"
 }

@@ -6,12 +6,6 @@
   "pack": "クレイバースト",
   "history": [
     {
-      "date": "2026-06-14",
-      "sale": 63900,
-      "buy": 58800,
-      "mercari": 50400
-    },
-    {
       "date": "2026-06-15",
       "sale": 64400,
       "buy": 58100,
@@ -1084,13 +1078,19 @@
       "sale": 74000,
       "buy": 71600,
       "mercari": 45600
+    },
+    {
+      "date": "2026-12-12",
+      "sale": 73700,
+      "buy": 72400,
+      "mercari": 45700
     }
   ],
-  "currentSale": 74000,
-  "currentBuy": 71600,
-  "currentMercari": 45600,
+  "currentSale": 73700,
+  "currentBuy": 72400,
+  "currentMercari": 45700,
   "initialSale": 35000,
   "maxSale": 76500,
   "source": "各種カードショップ・メルカリの公開情報を元に作成",
-  "lastUpdated": "2026-12-11"
+  "lastUpdated": "2026-12-12"
 }
