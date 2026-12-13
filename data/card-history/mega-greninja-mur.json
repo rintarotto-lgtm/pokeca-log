@@ -6,12 +6,6 @@
   "pack": "ニンジャスピナー",
   "history": [
     {
-      "date": "2026-06-15",
-      "sale": 113200,
-      "buy": 75200,
-      "mercari": 100400
-    },
-    {
       "date": "2026-06-16",
       "sale": 113400,
       "buy": 74400,
@@ -1084,13 +1078,19 @@
       "sale": 115800,
       "buy": 76100,
       "mercari": 109600
+    },
+    {
+      "date": "2026-12-13",
+      "sale": 115800,
+      "buy": 75600,
+      "mercari": 108300
     }
   ],
   "currentSale": 115800,
-  "currentBuy": 76100,
-  "currentMercari": 109600,
+  "currentBuy": 75600,
+  "currentMercari": 108300,
   "initialSale": 92300,
   "maxSale": 118500,
   "source": "各種カードショップ・メルカリの公開情報を元に作成",
-  "lastUpdated": "2026-12-12"
+  "lastUpdated": "2026-12-13"
 }
