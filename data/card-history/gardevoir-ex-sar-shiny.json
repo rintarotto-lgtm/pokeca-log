@@ -6,14 +6,6 @@
   "pack": "シャイニートレジャーex",
   "history": [
     {
-      "date": "2026-06-22",
-      "sale": 18300,
-      "buy": 14300,
-      "mercari": 16600,
-      "psa10Sale": 33400,
-      "psa10Buy": 24100
-    },
-    {
       "date": "2026-06-23",
       "sale": 18100,
       "buy": 14400,
@@ -1444,15 +1436,23 @@
       "mercari": 15200,
       "psa10Sale": 31000,
       "psa10Buy": 22900
+    },
+    {
+      "date": "2026-12-21",
+      "sale": 15400,
+      "buy": 12500,
+      "mercari": 15200,
+      "psa10Sale": 30600,
+      "psa10Buy": 22900
     }
   ],
   "currentSale": 15400,
-  "currentBuy": 12700,
+  "currentBuy": 12500,
   "currentMercari": 15200,
-  "psa10CurrentSale": 31000,
+  "psa10CurrentSale": 30600,
   "psa10CurrentBuy": 22900,
   "initialSale": 11000,
   "maxSale": 18500,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-20"
+  "lastUpdated": "2026-12-21"
 }
