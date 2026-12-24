@@ -6,14 +6,6 @@
   "pack": "テラスタルフェスex",
   "history": [
     {
-      "date": "2026-06-25",
-      "sale": 64300,
-      "buy": 53500,
-      "mercari": 52800,
-      "psa10Sale": 92200,
-      "psa10Buy": 76600
-    },
-    {
       "date": "2026-06-26",
       "sale": 65000,
       "buy": 53100,
@@ -1444,15 +1436,23 @@
       "mercari": 53000,
       "psa10Sale": 86500,
       "psa10Buy": 81900
+    },
+    {
+      "date": "2026-12-24",
+      "sale": 70200,
+      "buy": 63600,
+      "mercari": 53600,
+      "psa10Sale": 87000,
+      "psa10Buy": 80700
     }
   ],
-  "currentSale": 69400,
-  "currentBuy": 63800,
-  "currentMercari": 53000,
-  "psa10CurrentSale": 86500,
-  "psa10CurrentBuy": 81900,
+  "currentSale": 70200,
+  "currentBuy": 63600,
+  "currentMercari": 53600,
+  "psa10CurrentSale": 87000,
+  "psa10CurrentBuy": 80700,
   "initialSale": 52000,
   "maxSale": 73400,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-23"
+  "lastUpdated": "2026-12-24"
 }
