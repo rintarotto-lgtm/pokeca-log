@@ -6,12 +6,6 @@
   "pack": "ドリームリーグ",
   "history": [
     {
-      "date": "2026-06-26",
-      "sale": 54200,
-      "buy": 45400,
-      "mercari": 49000
-    },
-    {
       "date": "2026-06-27",
       "sale": 54700,
       "buy": 45500,
@@ -1084,13 +1078,19 @@
       "sale": 56500,
       "buy": 43700,
       "mercari": 53300
+    },
+    {
+      "date": "2026-12-25",
+      "sale": 57000,
+      "buy": 43400,
+      "mercari": 53300
     }
   ],
-  "currentSale": 56500,
-  "currentBuy": 43700,
+  "currentSale": 57000,
+  "currentBuy": 43400,
   "currentMercari": 53300,
   "initialSale": 40000,
   "maxSale": 58600,
   "source": "各種カードショップ・メルカリの公開情報を元に作成",
-  "lastUpdated": "2026-12-24"
+  "lastUpdated": "2026-12-25"
 }
