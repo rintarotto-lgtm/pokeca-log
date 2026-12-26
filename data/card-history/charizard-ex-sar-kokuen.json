@@ -6,14 +6,6 @@
   "pack": "黒炎の支配者",
   "history": [
     {
-      "date": "2026-06-27",
-      "sale": 40600,
-      "buy": 32900,
-      "mercari": 42700,
-      "psa10Sale": 67200,
-      "psa10Buy": 56700
-    },
-    {
       "date": "2026-06-28",
       "sale": 41000,
       "buy": 32700,
@@ -1444,15 +1436,23 @@
       "mercari": 40600,
       "psa10Sale": 76400,
       "psa10Buy": 70100
+    },
+    {
+      "date": "2026-12-26",
+      "sale": 47500,
+      "buy": 35600,
+      "mercari": 41100,
+      "psa10Sale": 76600,
+      "psa10Buy": 69100
     }
   ],
   "currentSale": 47500,
-  "currentBuy": 35200,
-  "currentMercari": 40600,
-  "psa10CurrentSale": 76400,
-  "psa10CurrentBuy": 70100,
+  "currentBuy": 35600,
+  "currentMercari": 41100,
+  "psa10CurrentSale": 76600,
+  "psa10CurrentBuy": 69100,
   "initialSale": 35000,
   "maxSale": 47800,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-25"
+  "lastUpdated": "2026-12-26"
 }

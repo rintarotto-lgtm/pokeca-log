@@ -6,12 +6,6 @@
   "shrinked": true,
   "history": [
     {
-      "date": "2026-06-27",
-      "sale": 70400,
-      "buy": 60200,
-      "mercari": 65300
-    },
-    {
       "date": "2026-06-28",
       "sale": 70300,
       "buy": 59400,
@@ -1084,13 +1078,19 @@
       "sale": 69500,
       "buy": 45500,
       "mercari": 67600
+    },
+    {
+      "date": "2026-12-26",
+      "sale": 69500,
+      "buy": 46100,
+      "mercari": 68300
     }
   ],
   "currentSale": 69500,
-  "currentBuy": 45500,
-  "currentMercari": 67600,
+  "currentBuy": 46100,
+  "currentMercari": 68300,
   "initialSale": 65200,
   "maxSale": 75100,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-25"
+  "lastUpdated": "2026-12-26"
 }
