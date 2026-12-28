@@ -6,14 +6,6 @@
   "pack": "インフェルノX",
   "history": [
     {
-      "date": "2026-06-29",
-      "sale": 203200,
-      "buy": 223400,
-      "mercari": 204900,
-      "psa10Sale": 580300,
-      "psa10Buy": 572200
-    },
-    {
       "date": "2026-06-30",
       "sale": 200500,
       "buy": 222800,
@@ -1444,15 +1436,23 @@
       "mercari": 195900,
       "psa10Sale": 677100,
       "psa10Buy": 565500
+    },
+    {
+      "date": "2026-12-28",
+      "sale": 191500,
+      "buy": 247500,
+      "mercari": 198800,
+      "psa10Sale": 667600,
+      "psa10Buy": 565900
     }
   ],
-  "currentSale": 190800,
-  "currentBuy": 248700,
-  "currentMercari": 195900,
-  "psa10CurrentSale": 677100,
-  "psa10CurrentBuy": 565500,
+  "currentSale": 191500,
+  "currentBuy": 247500,
+  "currentMercari": 198800,
+  "psa10CurrentSale": 667600,
+  "psa10CurrentBuy": 565900,
   "initialSale": 128000,
   "maxSale": 221500,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-27"
+  "lastUpdated": "2026-12-28"
 }
