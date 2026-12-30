@@ -6,12 +6,6 @@
   "pack": "シャイニートレジャーex",
   "history": [
     {
-      "date": "2026-07-01",
-      "sale": 13900,
-      "buy": 11400,
-      "mercari": 12500
-    },
-    {
       "date": "2026-07-02",
       "sale": 13900,
       "buy": 11400,
@@ -1084,13 +1078,19 @@
       "sale": 14400,
       "buy": 11500,
       "mercari": 14700
+    },
+    {
+      "date": "2026-12-30",
+      "sale": 14300,
+      "buy": 11300,
+      "mercari": 14800
     }
   ],
-  "currentSale": 14400,
-  "currentBuy": 11500,
-  "currentMercari": 14700,
+  "currentSale": 14300,
+  "currentBuy": 11300,
+  "currentMercari": 14800,
   "initialSale": 14000,
   "maxSale": 15400,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2026-12-29"
+  "lastUpdated": "2026-12-30"
 }
