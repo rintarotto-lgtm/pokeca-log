@@ -6,14 +6,6 @@
   "pack": "ポケモンカード151",
   "history": [
     {
-      "date": "2026-07-04",
-      "sale": 35700,
-      "buy": 31600,
-      "mercari": 29400,
-      "psa10Sale": 54100,
-      "psa10Buy": 39300
-    },
-    {
       "date": "2026-07-05",
       "sale": 35400,
       "buy": 31600,
@@ -1444,15 +1436,23 @@
       "mercari": 32500,
       "psa10Sale": 62500,
       "psa10Buy": 36100
+    },
+    {
+      "date": "2027-01-02",
+      "sale": 35800,
+      "buy": 29900,
+      "mercari": 32000,
+      "psa10Sale": 63000,
+      "psa10Buy": 35700
     }
   ],
-  "currentSale": 35300,
+  "currentSale": 35800,
   "currentBuy": 29900,
-  "currentMercari": 32500,
-  "psa10CurrentSale": 62500,
-  "psa10CurrentBuy": 36100,
+  "currentMercari": 32000,
+  "psa10CurrentSale": 63000,
+  "psa10CurrentBuy": 35700,
   "initialSale": 30000,
   "maxSale": 39400,
   "source": "各種カードショップ・メルカリ・スニダンの公開情報を元に作成",
-  "lastUpdated": "2027-01-01"
+  "lastUpdated": "2027-01-02"
 }
